@@ -1,0 +1,8 @@
+[package]
+name = "sortal"
+version = "0.1.0"
+edition = "2024"
+description = "High-performance sorted containers in Rust"
+license = "MIT"
+
+[dependencies]
